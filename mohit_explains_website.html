@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0d12">
+<meta name="description" content="Mohit Explains — Hindi documentaries and clear, practical explainers about business, transport, money and the systems behind everyday life.">
+<title>Mohit Explains — Ideas. Business. Reality.</title>
+<style>
+:root{--bg:#0b0d12;--panel:#121620;--panel2:#171d29;--text:#f4f6fb;--muted:#a6afbf;--line:#283142;--accent:#d7ff64;--accent2:#b8e943;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(11,13,18,.88);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.08)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:-.04em}.mark{display:grid;place-items:center;width:38px;height:38px;border-radius:11px;background:var(--accent);color:#10130a;font-size:18px;font-weight:950}.brand span:last-child{font-size:18px}.navlinks{display:flex;gap:28px;color:var(--muted);font-size:13px;font-weight:650}.navlinks a:hover{color:var(--accent)}.nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--accent);color:#10130a;border-radius:999px;padding:12px 19px;font-weight:800;font-size:13px;transition:.2s}.nav-cta:hover,.button:hover{background:#e5ff9a;transform:translateY(-2px)}
+.hero{padding:100px 0 86px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:620px;height:620px;right:-120px;top:-190px;background:radial-gradient(circle,rgba(215,255,100,.13),transparent 66%);pointer-events:none}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--accent);font-size:11px;letter-spacing:.17em;text-transform:uppercase;font-weight:850}.dot{width:7px;height:7px;background:var(--accent);border-radius:50%;box-shadow:0 0 14px var(--accent)}h1{font-size:clamp(52px,8.2vw,100px);line-height:.98;letter-spacing:-.075em;margin:25px 0 24px;max-width:900px}h1 em{font-style:normal;color:var(--accent)}.hero-copy{font-size:18px;color:var(--muted);max-width:590px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.button.secondary{background:transparent;color:var(--text);border:1px solid var(--line)}.button.secondary:hover{border-color:var(--accent);color:var(--accent);background:transparent}.hero-foot{display:flex;gap:34px;flex-wrap:wrap;margin-top:72px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}.hero-foot strong{display:block;color:var(--text);font-size:14px;margin-bottom:3px}
+section{padding:82px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:34px}.kicker{color:var(--accent);font-size:11px;font-weight:850;letter-spacing:.16em;text-transform:uppercase}.section-head h2{font-size:clamp(34px,5vw,54px);letter-spacing:-.06em;line-height:1.05;margin:10px 0 0}.section-head p{max-width:390px;color:var(--muted);margin:0}
+.feature{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}.feature-main,.feature-side{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:30px;min-height:280px;position:relative;overflow:hidden}.feature-main{background:linear-gradient(135deg,#1b2330,#10141c)}.feature-main:after{content:"₹";position:absolute;right:26px;bottom:-75px;font-size:300px;line-height:1;color:rgba(215,255,100,.07);font-weight:900}.feature-main h3{font-size:34px;line-height:1.08;letter-spacing:-.05em;max-width:460px;margin:25px 0 12px;position:relative;z-index:1}.feature-main p,.feature-side p{color:var(--muted);max-width:440px;position:relative;z-index:1}.tag{display:inline-block;border:1px solid #46513a;color:var(--accent);border-radius:999px;padding:6px 10px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;font-weight:800}.feature-side{display:flex;flex-direction:column;justify-content:space-between}.feature-side h3{font-size:23px;letter-spacing:-.04em;margin:12px 0}.arrow{color:var(--accent);font-size:25px}
+.topics{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.topic{padding:23px;border-radius:18px;background:var(--panel);border:1px solid var(--line);min-height:190px}.topic .num{color:var(--accent);font-size:12px;font-weight:850;letter-spacing:.12em}.topic h3{font-size:21px;letter-spacing:-.04em;margin:25px 0 7px}.topic p{font-size:14px;color:var(--muted);margin:0}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:center}.about-card{aspect-ratio:1/1;max-width:390px;border-radius:25px;background:linear-gradient(145deg,#202a37,#10141b);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}.about-card:before{content:"ME";font-size:clamp(100px,20vw,190px);font-weight:950;letter-spacing:-.12em;color:rgba(215,255,100,.12)}.about-card:after{content:"MOHIT EXPLAINS";position:absolute;bottom:24px;left:25px;color:var(--accent);font-size:11px;font-weight:850;letter-spacing:.18em}.about-copy h2{font-size:clamp(36px,5vw,56px);line-height:1.04;letter-spacing:-.06em;margin:12px 0 18px}.about-copy p{color:var(--muted);font-size:16px}.principles{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.principles span{border:1px solid var(--line);border-radius:999px;padding:8px 12px;font-size:12px;color:#d9dfeb}
+.callout{padding:44px;border-radius:24px;background:var(--accent);color:#11150a;display:flex;align-items:center;justify-content:space-between;gap:30px}.callout h2{font-size:clamp(30px,4vw,46px);letter-spacing:-.06em;line-height:1.05;margin:0 0 10px;max-width:620px}.callout p{margin:0;color:#394323}.callout .button{background:#11150a;color:#f4f6fb;white-space:nowrap}.callout .button:hover{background:#29321a}
+footer{padding:34px 0;border-top:1px solid var(--line);color:var(--muted);font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-brand{color:var(--text);font-weight:800}
+@media(max-width:760px){.navlinks{display:none}.hero{padding:75px 0 60px}.hero-foot{margin-top:50px}.section-head{display:block}.section-head p{margin-top:15px}.feature,.about{grid-template-columns:1fr}.feature-main{min-height:310px}.topics{grid-template-columns:1fr}.topic{min-height:150px}.about{gap:28px}.about-card{max-width:100%;aspect-ratio:1.3/1}.callout{padding:30px;display:block}.callout .button{margin-top:22px}.wrap{width:min(var(--max),calc(100% - 32px))}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home" aria-label="Mohit Explains home"><span class="mark">M</span><span>MOHIT EXPLAINS</span></a>
+  <nav class="navlinks" aria-label="Main navigation"><a href="#about">About</a><a href="#focus">What I cover</a><a href="#featured">Featured</a></nav>
+  <a class="nav-cta" href="#contact">Connect <span aria-hidden="true">↗</span></a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+  <div class="eyebrow"><span class="dot"></span> Independent creator · Hindi explainers</div>
+  <h1>Ideas behind<br>the <em>real world.</em></h1>
+  <p class="hero-copy">I'm Mohit Sarkar. Through Mohit Explains, I break down business, transport, money and everyday systems with clear storytelling, practical numbers and no unnecessary hype.</p>
+  <div class="hero-actions"><a class="button" href="#featured">Explore the channel <span aria-hidden="true">↘</span></a><a class="button secondary" href="#about">Get to know me</a></div>
+  <div class="hero-foot"><div><strong>Hindi-first</strong>Made for curious minds</div><div><strong>Research-led</strong>Facts before opinions</div><div><strong>Practical</strong>Real-world context</div></div>
+</div></section>
+<section id="featured"><div class="wrap">
+  <div class="section-head"><div><div class="kicker">Featured direction</div><h2>Understand the<br>business behind it.</h2></div><p>Stories that go beyond headlines—looking at how an industry works, what it costs, and where the money actually goes.</p></div>
+  <div class="feature">
+    <article class="feature-main"><span class="tag">Documentary series · In development</span><h3>Truck owner's actual income</h3><p>A grounded look at the economics of running a heavy truck: freight, fuel, return loads, EMI, maintenance and the margin left at the end.</p></article>
+    <article class="feature-side"><div><span class="tag">The approach</span><h3>Not just revenue. The full calculation.</h3><p>Every number needs context. Every assumption should be visible. Realistic analysis beats flashy claims.</p></div><div class="arrow" aria-hidden="true">↗</div></article>
+  </div>
+</div></section>
+<section id="focus"><div class="wrap">
+  <div class="section-head"><div><div class="kicker">What I cover</div><h2>Curiosity, with context.</h2></div><p>A focused mix of subjects connected by one question: how does the real world actually work?</p></div>
+  <div class="topics">
+    <article class="topic"><div class="num">01 / TRANSPORT</div><h3>Roads & logistics</h3><p>Truck economics, freight movement, fleet operations and the realities of transport.</p></article>
+    <article class="topic"><div class="num">02 / BUSINESS</div><h3>Business breakdowns</h3><p>How businesses earn, spend, grow and manage risk—without hiding the difficult parts.</p></article>
+    <article class="topic"><div class="num">03 / MONEY</div><h3>Numbers that matter</h3><p>Costs, margins, financing and practical calculations explained in plain language.</p></article>
+  </div>
+</div></section>
+<section id="about"><div class="wrap about">
+  <div class="about-card" role="img" aria-label="Mohit Explains monogram artwork"></div>
+  <div class="about-copy"><div class="kicker">The person behind the channel</div><h2>I'm Mohit.<br>I ask how things work.</h2><p>Mohit Explains is my platform for learning in public and turning complex topics into understandable Hindi stories. The goal is simple: make useful information easier to follow, question assumptions, and show the calculations behind the conclusion.</p><p>This is a growing project. I value accuracy, transparency and practical detail over exaggerated promises.</p><div class="principles"><span>Clear explanations</span><span>Visible assumptions</span><span>Honest storytelling</span></div></div>
+</div></section>
+<section id="contact"><div class="wrap"><div class="callout"><div><h2>Have a topic worth explaining?</h2><p>Follow the work and come back as the channel grows.</p></div><a class="button" href="https://www.youtube.com/results?search_query=Mohit+Explains" target="_blank" rel="noopener noreferrer">Find Mohit Explains on YouTube ↗</a></div></div></section>
+</main>
+<footer><div class="wrap footer-inner"><div><span class="footer-brand">MOHIT EXPLAINS</span> <span> — Ideas. Business. Reality.</span></div><div>© <span id="year">2026</span> Mohit Sarkar. Built with clarity.</div></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
